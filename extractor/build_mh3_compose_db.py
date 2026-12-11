@@ -451,12 +451,17 @@ def main():
 
     avail_drawables = set(os.listdir(DRAWABLES_DIR))
     ref_icons = {}
+    cache_path = os.path.join(SCRIPT_DIR, "item_icons_cache.json")
+    if os.path.exists(cache_path):
+        with open(cache_path) as f:
+            for nm, pair in json.load(f).items():
+                ref_icons[nm] = (pair[0], pair[1])
     if os.path.exists(REF_MH4U_DB):
         ref = sqlite3.connect(REF_MH4U_DB)
         for nm, ic, col in ref.execute("SELECT name, icon_name, icon_color FROM items WHERE type='' AND icon_name != ''"):
             ref_icons[nm] = (ic, col)
         ref.close()
-    print(f"Loaded {len(ref_icons)} reference item icons from MH4U DB")
+    print(f"Loaded {len(ref_icons)} reference item icons")
 
     if os.path.exists(OUT_DB):
         os.remove(OUT_DB)

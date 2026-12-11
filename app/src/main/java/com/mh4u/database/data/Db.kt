@@ -9,7 +9,7 @@ import java.util.zip.ZipInputStream
 /** Opens the bundled MH3 database (assets/databases/mh3.db.zip) read-only. */
 object Db {
     private const val NAME = "mh3.db"
-    private const val VERSION = 3
+    private const val VERSION = 4
     private var db: SQLiteDatabase? = null
 
     var suffix = ""

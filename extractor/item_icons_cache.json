@@ -1,0 +1,2458 @@
+{
+"Abalone Piece": [
+"mh4u_item_questionmark_grey",
+10
+],
+"Adamant Pill": [
+"mh4u_item_sac_orange",
+7
+],
+"Adamant Seed": [
+"mh4u_item_seed_orange",
+7
+],
+"Adv Armor Sphere": [
+"mh4u_item_sphere_orange",
+7
+],
+"Agnaktor Beak": [
+"mh4u_item_fang_red",
+1
+],
+"Agnaktor Claw": [
+"mh4u_item_fang_red",
+1
+],
+"Agnaktor Claw+": [
+"mh4u_item_fang_red",
+1
+],
+"Agnaktor Coin": [
+"mh4u_item_coin_red",
+1
+],
+"Agnaktor Fin": [
+"mh4u_item_fish_red",
+1
+],
+"Agnaktor Fin+": [
+"mh4u_item_carapace_red",
+1
+],
+"Agnaktor Hide": [
+"mh4u_item_hide_red",
+1
+],
+"Agnaktor Hide+": [
+"mh4u_item_hide_red",
+1
+],
+"Agnaktor Scale": [
+"mh4u_item_scale_red",
+1
+],
+"Agnaktor Shell": [
+"mh4u_item_carapace_red",
+1
+],
+"Agnaktor Tail": [
+"mh4u_item_scale_red",
+1
+],
+"AgnaktorCarapace": [
+"mh4u_item_carapace_red",
+1
+],
+"Air Philter": [
+"mh4u_item_questionmark_white",
+0
+],
+"Airweed": [
+"mh4u_item_questionmark_blue",
+3
+],
+"Alatreon Plate": [
+"mh4u_item_scale_purple",
+5
+],
+"Alatreon Scute": [
+"mh4u_item_scale_purple",
+5
+],
+"Alatreon Tail": [
+"mh4u_item_scale_purple",
+5
+],
+"Alatreon Talon": [
+"mh4u_item_fang_purple",
+5
+],
+"Alatreon Webbing": [
+"mh4u_item_webbing_purple",
+5
+],
+"Altaroth Jaw": [
+"mh4u_item_fang_yellowgreen",
+9
+],
+"Altaroth Stomach": [
+"mh4u_item_sac_yellowgreen",
+9
+],
+"Amber Tusks": [
+"mh4u_item_fang_orange",
+7
+],
+"Amber Tusks+": [
+"mh4u_item_fang_orange",
+7
+],
+"Ancient Potion": [
+"mh4u_item_sac_red",
+1
+],
+"Ancient Shard": [
+"mh4u_item_questionmark_grey",
+10
+],
+"Ancient Skin Oil": [
+"mh4u_item_liquid_white",
+0
+],
+"Anti-dragon Bomb": [
+"mh4u_item_barrel_bomb_yellow",
+4
+],
+"Antidote": [
+"mh4u_item_liquid_blue",
+3
+],
+"Antidote Herb": [
+"mh4u_item_herb_blue",
+3
+],
+"Antidote Horn": [
+"mh4u_item_flute_blue",
+3
+],
+"Antiseptic Stone": [
+"mh4u_item_ore_yellow",
+4
+],
+"Aquaglow Jewel": [
+"mh4u_item_jewel_cyan",
+6
+],
+"Armor Horn": [
+"mh4u_item_flute_orange",
+7
+],
+"Armor S I": [
+"mh4u_item_ammo_orange",
+7
+],
+"Armor S II": [
+"mh4u_item_ammo_orange",
+7
+],
+"Armor Sphere": [
+"mh4u_item_sphere_blue",
+3
+],
+"Armor Sphere+": [
+"mh4u_item_sphere_green",
+2
+],
+"Armor Stone": [
+"mh4u_item_ore_white",
+0
+],
+"Armorcharm": [
+"mh4u_item_sac_orange",
+7
+],
+"Armorfish Morsel": [
+"mh4u_item_fish_white",
+0
+],
+"Armorskin": [
+"mh4u_item_liquid_orange",
+7
+],
+"Armortalon": [
+"mh4u_item_fang_orange",
+7
+],
+"Arowana Bait": [
+"mh4u_item_fish_white",
+0
+],
+"Atlantis Crab": [
+"mh4u_item_bug_red",
+1
+],
+"Azure Dragongem": [
+"mh4u_item_monster_jewel_purple",
+5
+],
+"BBQ Spit": [
+"mh4u_item_bbqspit_red",
+1
+],
+"BBQ with Mask": [
+"mh4u_item_questionmark_white",
+0
+],
+"Baggi Hide": [
+"mh4u_item_hide_cyan",
+6
+],
+"Baggi Scale": [
+"mh4u_item_scale_cyan",
+6
+],
+"Ballista Ammo": [
+"mh4u_item_ammo_grey",
+10
+],
+"Ballista Binder": [
+"mh4u_item_ammo_yellow",
+4
+],
+"Barioth Carapace": [
+"mh4u_item_carapace_white",
+0
+],
+"Barioth Claw": [
+"mh4u_item_fang_white",
+0
+],
+"Barioth Claw+": [
+"mh4u_item_fang_white",
+0
+],
+"Barioth Coin": [
+"mh4u_item_coin_white",
+0
+],
+"Barioth Pelt": [
+"mh4u_item_hide_white",
+0
+],
+"Barioth Pelt+": [
+"mh4u_item_hide_white",
+0
+],
+"Barioth Shell": [
+"mh4u_item_carapace_white",
+0
+],
+"Barioth Spike": [
+"mh4u_item_scale_white",
+0
+],
+"Barioth Tail": [
+"mh4u_item_scale_white",
+0
+],
+"Barrel Bomb L": [
+"mh4u_item_barrel_bomb_red",
+1
+],
+"Barrel Bomb L+": [
+"mh4u_item_barrel_bomb_red",
+1
+],
+"Barrel Bomb S": [
+"mh4u_item_barrel_bomb_yellow",
+4
+],
+"Barrel Bomb S+": [
+"mh4u_item_barrel_bomb_yellow",
+4
+],
+"Barroth Carapace": [
+"mh4u_item_carapace_orange",
+7
+],
+"Barroth Claw": [
+"mh4u_item_fang_orange",
+7
+],
+"Barroth Claw+": [
+"mh4u_item_fang_orange",
+7
+],
+"Barroth Coin": [
+"mh4u_item_coin_white",
+0
+],
+"Barroth Ridge": [
+"mh4u_item_scale_orange",
+7
+],
+"Barroth Ridge+": [
+"mh4u_item_scale_orange",
+7
+],
+"Barroth Scalp": [
+"mh4u_item_carapace_orange",
+7
+],
+"Barroth Shell": [
+"mh4u_item_shell_orange",
+7
+],
+"Barroth Tail": [
+"mh4u_item_scale_orange",
+7
+],
+"Bathycite Ore": [
+"mh4u_item_ore_pink",
+8
+],
+"Beautiful Scale": [
+"mh4u_item_scale_blue",
+3
+],
+"Big Fin": [
+"mh4u_item_fish_orange",
+7
+],
+"Binoculars": [
+"mh4u_item_binoculars",
+0
+],
+"Bird Wyvern Bone": [
+"mh4u_item_bone_blue",
+3
+],
+"Bird Wyvern Claw": [
+"mh4u_item_fang_orange",
+7
+],
+"Bird Wyvern Fang": [
+"mh4u_item_fang_purple",
+5
+],
+"Bird Wyvern Gem": [
+"mh4u_item_monster_jewel_blue",
+3
+],
+"Bitterbug": [
+"mh4u_item_bug_blue",
+3
+],
+"Bizzy Bees": [
+"mh4u_item_bug_yellow",
+4
+],
+"Black Gem Ticket": [
+"mh4u_item_monster_jewel_grey",
+10
+],
+"Black Pearl": [
+"mh4u_item_scale_grey",
+10
+],
+"Bloodrun Jewel": [
+"mh4u_item_jewel_purple",
+5
+],
+"Bloodstone": [
+"mh4u_item_ore_red",
+1
+],
+"Blue Kelbi Horn": [
+"mh4u_item_fang_green",
+2
+],
+"Blue Mushroom": [
+"mh4u_item_mushroom_blue",
+3
+],
+"Bnahabra Shell": [
+"mh4u_item_shell_yellow",
+4
+],
+"Bnahabra Wing": [
+"mh4u_item_webbing_yellow",
+4
+],
+"BnahabraCarapace": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Bomb Arowana": [
+"mh4u_item_fish_purple",
+5
+],
+"Bomb Casing": [
+"mh4u_item_bomb_white",
+0
+],
+"Bomb Sac": [
+"mh4u_item_sac_grey",
+10
+],
+"Bomberry": [
+"mh4u_item_seed_grey",
+10
+],
+"Bone": [
+"mh4u_item_bone_white",
+0
+],
+"Bone Husk L": [
+"mh4u_item_bone_white",
+0
+],
+"Bone Husk S": [
+"mh4u_item_bone_white",
+0
+],
+"Book of Combos 1": [
+"mh4u_item_book_grey",
+10
+],
+"Book of Combos 2": [
+"mh4u_item_book_grey",
+10
+],
+"Book of Combos 3": [
+"mh4u_item_book_white",
+0
+],
+"Book of Combos 4": [
+"mh4u_item_book_white",
+0
+],
+"Book of Combos 5": [
+"mh4u_item_book_yellow",
+4
+],
+"Bounce Bomb": [
+"mh4u_item_barrel_bomb_blue",
+3
+],
+"Bounce Bomb+": [
+"mh4u_item_barrel_bomb_blue",
+3
+],
+"Brkn Skypiercer": [
+"mh4u_item_ammo_purple",
+5
+],
+"Broken Shell": [
+"mh4u_item_carapace_grey",
+10
+],
+"Bubbly Fountain": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Bug Net": [
+"mh4u_item_bugnet_white",
+0
+],
+"BugMaker! Pro": [
+"mh4u_item_bug_purple",
+5
+],
+"Bughopper": [
+"mh4u_item_bug_white",
+0
+],
+"Burnt Meat": [
+"mh4u_item_meat_grey",
+10
+],
+"Burst Arowana": [
+"mh4u_item_fish_green",
+2
+],
+"Cactus Flower": [
+"mh4u_item_herb_pink",
+8
+],
+"Cannon Ammo": [
+"mh4u_item_ammo_grey",
+10
+],
+"Carbalite Ore": [
+"mh4u_item_ore_purple",
+5
+],
+"Catalyst": [
+"mh4u_item_sac_grey",
+10
+],
+"Ceadeus Fur": [
+"mh4u_item_hide_white",
+0
+],
+"Ceadeus Hide": [
+"mh4u_item_hide_white",
+0
+],
+"Ceadeus Scale": [
+"mh4u_item_scale_white",
+0
+],
+"Ceadeus Tail": [
+"mh4u_item_scale_white",
+0
+],
+"Chilled Meat": [
+"mh4u_item_meat_blue",
+3
+],
+"Choice Mushroom": [
+"mh4u_item_mushroom_white",
+0
+],
+"Cleanser": [
+"mh4u_item_liquid_cyan",
+6
+],
+"Clust S Lv1": [
+"mh4u_item_ammo_white",
+0
+],
+"Clust S Lv2": [
+"mh4u_item_ammo_white",
+0
+],
+"Clust S Lv3": [
+"mh4u_item_ammo_white",
+0
+],
+"Coma Sac": [
+"mh4u_item_sac_blue",
+3
+],
+"Commendation": [
+"mh4u_item_ticket_orange",
+7
+],
+"Conqueror's Seal": [
+"mh4u_item_ticket_red",
+1
+],
+"Cool Drink": [
+"mh4u_item_liquid_white",
+0
+],
+"Crag S Lv1": [
+"mh4u_item_ammo_white",
+0
+],
+"Crag S Lv2": [
+"mh4u_item_ammo_white",
+0
+],
+"Crag S Lv3": [
+"mh4u_item_ammo_white",
+0
+],
+"Cricket": [
+"mh4u_item_bug_green",
+2
+],
+"Crooked Horn": [
+"mh4u_item_fang_white",
+0
+],
+"Crown's Gemstone": [
+"mh4u_item_ore_red",
+1
+],
+"Crystal Bone": [
+"mh4u_item_bone_purple",
+5
+],
+"Curved Fang": [
+"mh4u_item_fang_white",
+0
+],
+"Dark Metal": [
+"mh4u_item_questionmark_white",
+0
+],
+"Dash Extract": [
+"mh4u_item_liquid_yellow",
+4
+],
+"Dash Juice": [
+"mh4u_item_liquid_yellow",
+4
+],
+"Dazzling Crown": [
+"mh4u_item_carapace_orange",
+7
+],
+"Deep Dragongem": [
+"mh4u_item_mantle_grey",
+10
+],
+"Demon Horn": [
+"mh4u_item_flute_red",
+1
+],
+"Demon S I": [
+"mh4u_item_ammo_red",
+1
+],
+"Demon S II": [
+"mh4u_item_ammo_red",
+1
+],
+"Demondrug": [
+"mh4u_item_liquid_red",
+1
+],
+"Deviljho Coin": [
+"mh4u_item_coin_purple",
+5
+],
+"Deviljho Fang": [
+"mh4u_item_fang_grey",
+10
+],
+"Deviljho Gem": [
+"mh4u_item_monster_jewel_darkgreen",
+13
+],
+"Deviljho Hide": [
+"mh4u_item_hide_darkgreen",
+13
+],
+"Deviljho Scale": [
+"mh4u_item_scale_darkgreen",
+13
+],
+"Deviljho Scalp": [
+"mh4u_item_carapace_darkgreen",
+13
+],
+"Deviljho Tail": [
+"mh4u_item_carapace_darkgreen",
+13
+],
+"Deviljho Talon": [
+"mh4u_item_fang_darkgreen",
+13
+],
+"Diablos Carapace": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Diablos Coin": [
+"mh4u_item_coin_yellow",
+4
+],
+"Diablos Fang": [
+"mh4u_item_fang_yellow",
+4
+],
+"Diablos Marrow": [
+"mh4u_item_bone_yellow",
+4
+],
+"Diablos Ridge": [
+"mh4u_item_scale_yellow",
+4
+],
+"Diablos Shell": [
+"mh4u_item_shell_gold",
+11
+],
+"Diablos Tailcase": [
+"mh4u_item_scale_yellow",
+4
+],
+"Double BBQ Spit": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Dragon S": [
+"mh4u_item_ammo_red",
+1
+],
+"Dragon Toadstool": [
+"mh4u_item_mushroom_red",
+1
+],
+"Dragonbone Piece": [
+"mh4u_item_bone_white",
+0
+],
+"Dragonbone Relic": [
+"mh4u_item_bone_white",
+0
+],
+"Dragonfell Berry": [
+"mh4u_item_seed_red",
+1
+],
+"Dragonite Figure": [
+"mh4u_item_ore_red",
+1
+],
+"Dragonite Ore": [
+"mh4u_item_ore_green",
+2
+],
+"Drugged Meat": [
+"mh4u_item_meat_blue",
+3
+],
+"Dung": [
+"mh4u_item_dung",
+0
+],
+"Dung Bomb": [
+"mh4u_item_dung",
+0
+],
+"ERR113": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR147": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR155": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR157": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR158": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR159": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR160": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR161": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR162": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR164": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR167": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR178": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR217": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR242": [
+"mh4u_item_questionmark_orange",
+7
+],
+"ERR245": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR256": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR257": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR258": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR259": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR260": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR261": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR262": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR270": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR271": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR368": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR369": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR370": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR371": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR372": [
+"mh4u_item_questionmark_white",
+0
+],
+"ERR89": [
+"mh4u_item_questionmark_white",
+0
+],
+"EZ Barrel Bomb L": [
+"mh4u_item_barrel_bomb_blue",
+3
+],
+"EZ Flash Bomb": [
+"mh4u_item_bomb_blue",
+3
+],
+"EZ Shock Trap": [
+"mh4u_item_trap_purple",
+5
+],
+"Earth Crystal": [
+"mh4u_item_ore_white",
+0
+],
+"Earth Dragongem": [
+"mh4u_item_mantle_yellow",
+4
+],
+"Eggie Piggie": [
+"mh4u_item_egg_yellow",
+4
+],
+"ElderDragonBlood": [
+"mh4u_item_questionmark_red",
+1
+],
+"Eldest Saturnian": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Energy Drink": [
+"mh4u_item_liquid_yellow",
+4
+],
+"Ethnic Wyvrnmeat": [
+"mh4u_item_meat_white",
+0
+],
+"Exciteshroom": [
+"mh4u_item_mushroom_purple",
+5
+],
+"Exhaust S": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Farcaster": [
+"mh4u_item_smoke_green",
+2
+],
+"Fearsome Maw": [
+"mh4u_item_sac_red",
+1
+],
+"Felvine": [
+"mh4u_item_herb_yellow",
+4
+],
+"Felvine Bomb": [
+"mh4u_item_barrel_bomb_pink",
+8
+],
+"Fertile Mud": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Fine Pelt": [
+"mh4u_item_fish_orange",
+7
+],
+"Fire Herb": [
+"mh4u_item_herb_red",
+1
+],
+"Firecell Stone": [
+"mh4u_item_ore_orange",
+7
+],
+"Firedouse Berry": [
+"mh4u_item_herb_red",
+1
+],
+"Firefly": [
+"mh4u_item_bug_yellow",
+4
+],
+"Firestone": [
+"mh4u_item_ore_red",
+1
+],
+"First-aid Med": [
+"mh4u_item_liquid_green",
+2
+],
+"Fish Finder": [
+"mh4u_item_fish_orange",
+7
+],
+"Fishing Harpoon": [
+"mh4u_item_fish_cyan",
+6
+],
+"Flabby Hide": [
+"mh4u_item_hide_white",
+0
+],
+"Flabby Hide+": [
+"mh4u_item_hide_white",
+0
+],
+"Flamboyant Quill": [
+"mh4u_item_bug_pink",
+8
+],
+"Flame Sac": [
+"mh4u_item_sac_red",
+1
+],
+"Flaming S": [
+"mh4u_item_ammo_red",
+1
+],
+"Flash Bomb": [
+"mh4u_item_bomb_yellow",
+4
+],
+"Flashbug": [
+"mh4u_item_bug_yellow",
+4
+],
+"Flintstone": [
+"mh4u_item_ore_red",
+1
+],
+"Fortune Fang": [
+"mh4u_item_fang_yellow",
+4
+],
+"Fossil Piece": [
+"mh4u_item_questionmark_grey",
+10
+],
+"Freeze S": [
+"mh4u_item_ammo_blue",
+3
+],
+"Freezer Sac": [
+"mh4u_item_sac_white",
+0
+],
+"Frog": [
+"mh4u_item_bait_blue",
+3
+],
+"Frost Sac": [
+"mh4u_item_sac_white",
+0
+],
+"Funky Pheromones": [
+"mh4u_item_questionmark_white",
+0
+],
+"Garbage": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Giant Skull": [
+"mh4u_item_bug_white",
+0
+],
+"Giggi Stinger": [
+"mh4u_item_questionmark_white",
+0
+],
+"Glittering Scale": [
+"mh4u_item_scale_yellow",
+4
+],
+"Gluehopper": [
+"mh4u_item_questionmark_white",
+0
+],
+"Glutton Tuna": [
+"mh4u_item_fish_orange",
+7
+],
+"Gobul Coin": [
+"mh4u_item_coin_purple",
+5
+],
+"Gobul Fin": [
+"mh4u_item_fish_purple",
+5
+],
+"Gobul Fin+": [
+"mh4u_item_fish_purple",
+5
+],
+"Gobul Hide": [
+"mh4u_item_hide_purple",
+5
+],
+"Gobul Hide+": [
+"mh4u_item_hide_purple",
+5
+],
+"Gobul Lantern": [
+"mh4u_item_bug_white",
+0
+],
+"Gobul Lantern+": [
+"mh4u_item_bug_white",
+0
+],
+"Gobul Spike": [
+"mh4u_item_scale_purple",
+5
+],
+"Gobul Spike+": [
+"mh4u_item_carapace_purple",
+5
+],
+"Gobul Whisker": [
+"mh4u_item_questionmark_purple",
+5
+],
+"Godbug": [
+"mh4u_item_bug_white",
+0
+],
+"Gold Needle": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Golden Bone": [
+"mh4u_item_bone_yellow",
+4
+],
+"Golden Egg": [
+"mh4u_item_egg_yellow",
+4
+],
+"Golden Medallion": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Goldenfish": [
+"mh4u_item_fish_yellow",
+4
+],
+"Goldenfish Bait": [
+"mh4u_item_bait_yellow",
+4
+],
+"Gourmet Voucher": [
+"mh4u_item_mealticket_yellow",
+4
+],
+"Gracium": [
+"mh4u_item_questionmark_white",
+0
+],
+"Great Baggi Claw": [
+"mh4u_item_fang_cyan",
+6
+],
+"Great Baggi Hide": [
+"mh4u_item_hide_cyan",
+6
+],
+"Great Jaggi Claw": [
+"mh4u_item_fang_purple",
+5
+],
+"Great Jaggi Coin": [
+"mh4u_item_coin_yellow",
+4
+],
+"Great Jaggi Head": [
+"mh4u_item_carapace_purple",
+5
+],
+"Great Jaggi Hide": [
+"mh4u_item_hide_purple",
+5
+],
+"Great Piggie": [
+"mh4u_item_questionmark_red",
+1
+],
+"Guildie (Blue)": [
+"mh4u_item_questionmark_red",
+1
+],
+"Guildie (Green)": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Guildie (Red)": [
+"mh4u_item_questionmark_white",
+0
+],
+"Gunpowder": [
+"mh4u_item_sac_red",
+1
+],
+"Health Horn": [
+"mh4u_item_flute_green",
+2
+],
+"HellHunter Tag": [
+"mh4u_item_questionmark_green",
+2
+],
+"Herb": [
+"mh4u_item_herb_green",
+2
+],
+"Herbal Medicine": [
+"mh4u_item_sac_white",
+0
+],
+"Herbivore Egg": [
+"mh4u_item_egg_orange",
+7
+],
+"Hercudrome": [
+"mh4u_item_bug_red",
+1
+],
+"High-qualty Pelt": [
+"mh4u_item_hide_green",
+2
+],
+"Honey": [
+"mh4u_item_webbing_orange",
+7
+],
+"Hot Drink": [
+"mh4u_item_liquid_red",
+1
+],
+"Hot Meat": [
+"mh4u_item_meat_red",
+1
+],
+"Hot Pepper": [
+"mh4u_item_herb_red",
+1
+],
+"Hrd Armor Sphere": [
+"mh4u_item_monster_jewel_purple",
+5
+],
+"Hunter King Coin": [
+"mh4u_item_coin_white",
+0
+],
+"Hunting Horn": [
+"mh4u_item_fang_yellow",
+4
+],
+"Huskberry": [
+"mh4u_item_husk_grey",
+10
+],
+"Hvy Armor Sphere": [
+"mh4u_item_monster_jewel_red",
+1
+],
+"Hydro Hide": [
+"mh4u_item_hide_yellow",
+4
+],
+"Ice Crystal": [
+"mh4u_item_ore_cyan",
+6
+],
+"Icethaw Pellet": [
+"mh4u_item_ammo_white",
+0
+],
+"Immature Sponge": [
+"mh4u_item_hide_yellow",
+4
+],
+"Immunizer": [
+"mh4u_item_liquid_yellow",
+4
+],
+"Incomplete Crown": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Incomplete Plans": [
+"mh4u_item_questionmark_blue",
+3
+],
+"Inferno Sac": [
+"mh4u_item_sac_red",
+1
+],
+"Insect Husk": [
+"mh4u_item_bug_grey",
+10
+],
+"Iron Figure": [
+"mh4u_item_ore_white",
+0
+],
+"Iron Ore": [
+"mh4u_item_ore_grey",
+10
+],
+"Iron Pickaxe": [
+"mh4u_item_pickaxe_white",
+0
+],
+"Isisium": [
+"mh4u_item_questionmark_white",
+0
+],
+"Ivy": [
+"mh4u_item_herb_green",
+2
+],
+"Jaggi Hide": [
+"mh4u_item_hide_purple",
+5
+],
+"Jaggi Hide+": [
+"mh4u_item_hide_purple",
+5
+],
+"Jaggi Scale": [
+"mh4u_item_scale_purple",
+5
+],
+"Jumbo Pearl": [
+"mh4u_item_monster_jewel_white",
+0
+],
+"Kelbi Horn": [
+"mh4u_item_fang_blue",
+3
+],
+"Kelbi Horn Objet": [
+"mh4u_item_fang_white",
+0
+],
+"Killer Beetle": [
+"mh4u_item_bug_green",
+2
+],
+"King's Frill": [
+"mh4u_item_webbing_purple",
+5
+],
+"Lagia Sapphire": [
+"mh4u_item_questionmark_blue",
+3
+],
+"Lagiacrus Claw": [
+"mh4u_item_fang_cyan",
+6
+],
+"Lagiacrus Claw+": [
+"mh4u_item_fang_cyan",
+6
+],
+"Lagiacrus Coin": [
+"mh4u_item_coin_cyan",
+6
+],
+"Lagiacrus Hide": [
+"mh4u_item_hide_cyan",
+6
+],
+"Lagiacrus Hide+": [
+"mh4u_item_hide_cyan",
+6
+],
+"Lagiacrus Horn": [
+"mh4u_item_fang_cyan",
+6
+],
+"Lagiacrus Horn+": [
+"mh4u_item_fang_cyan",
+6
+],
+"Lagiacrus Plate": [
+"mh4u_item_scale_cyan",
+6
+],
+"Lagiacrus Scale": [
+"mh4u_item_scale_cyan",
+6
+],
+"Lagiacrus Scale+": [
+"mh4u_item_scale_cyan",
+6
+],
+"Lagiacrus Tail": [
+"mh4u_item_scale_cyan",
+6
+],
+"Large Barrel": [
+"mh4u_item_barrel_red",
+1
+],
+"Lazurite Jewel": [
+"mh4u_item_jewel_yellow",
+4
+],
+"Leader's Crest": [
+"mh4u_item_scale_cyan",
+6
+],
+"Lifecrystals": [
+"mh4u_item_sac_white",
+0
+],
+"Lifepowder": [
+"mh4u_item_sac_white",
+0
+],
+"Lightcrystal": [
+"mh4u_item_ore_grey",
+10
+],
+"Lightning Ticket": [
+"mh4u_item_ticket_yellow",
+4
+],
+"Lion King's Seal": [
+"mh4u_item_questionmark_orange",
+7
+],
+"Luminous Organ": [
+"mh4u_item_monster_jewel_cyan",
+6
+],
+"Machalite Figure": [
+"mh4u_item_ore_yellow",
+4
+],
+"Machalite Ore": [
+"mh4u_item_ore_blue",
+3
+],
+"Magma Fountain": [
+"mh4u_item_questionmark_red",
+1
+],
+"Majestic Horn": [
+"mh4u_item_fang_gold",
+11
+],
+"Map": [
+"mh4u_item_mealticket_white",
+0
+],
+"Marshland Plant": [
+"mh4u_item_herb_yellow",
+4
+],
+"Max Potion": [
+"mh4u_item_sac_yellow",
+4
+],
+"Mega Air Philter": [
+"mh4u_item_questionmark_white",
+0
+],
+"Mega Armorskin": [
+"mh4u_item_liquid_orange",
+7
+],
+"Mega Bug Net": [
+"mh4u_item_bugnet_yellow",
+4
+],
+"Mega Dash Juice": [
+"mh4u_item_liquid_yellow",
+4
+],
+"Mega Demondrug": [
+"mh4u_item_liquid_red",
+1
+],
+"Mega Fishing Fly": [
+"mh4u_item_bait_pink",
+8
+],
+"Mega Harpoon": [
+"mh4u_item_questionmark_white",
+0
+],
+"Mega Nutrients": [
+"mh4u_item_liquid_cyan",
+6
+],
+"Mega Pickaxe": [
+"mh4u_item_pickaxe_yellow",
+4
+],
+"Mega Potion": [
+"mh4u_item_liquid_green",
+2
+],
+"Might Pill": [
+"mh4u_item_sac_red",
+1
+],
+"Might Seed": [
+"mh4u_item_seed_red",
+1
+],
+"Mini Oxy Supply": [
+"mh4u_item_questionmark_white",
+0
+],
+"Mini Whetstone": [
+"mh4u_item_whetstone",
+0
+],
+"Model Airship": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Model Piggieship": [
+"mh4u_item_questionmark_red",
+1
+],
+"Model Sandskiff": [
+"mh4u_item_questionmark_white",
+0
+],
+"Mohran Brace": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Mohran Brace+": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Mohran Carapace": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Mohran Scale": [
+"mh4u_item_scale_yellow",
+4
+],
+"Mohran Scale+": [
+"mh4u_item_scale_yellow",
+4
+],
+"Mohran Shell": [
+"mh4u_item_carapace_yellow",
+4
+],
+"MohranFang Objet": [
+"mh4u_item_fang_red",
+1
+],
+"Monster Bone L": [
+"mh4u_item_bone_yellow",
+4
+],
+"Monster Bone M": [
+"mh4u_item_bone_yellow",
+4
+],
+"Monster Bone S": [
+"mh4u_item_bone_yellow",
+4
+],
+"Monster Bone+": [
+"mh4u_item_bone_orange",
+7
+],
+"Monster Broth": [
+"mh4u_item_liquid_blue",
+3
+],
+"Monster Fluid": [
+"mh4u_item_liquid_cyan",
+6
+],
+"Monster Guts": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Moonlight Fang": [
+"mh4u_item_fang_yellow",
+4
+],
+"Mystery Bone": [
+"mh4u_item_bone_yellow",
+4
+],
+"Mystery Charm": [
+"mh4u_item_charm_stone_grey",
+10
+],
+"Mystic Narwhal": [
+"mh4u_item_questionmark_blue",
+3
+],
+"Needleberry": [
+"mh4u_item_seed_grey",
+10
+],
+"Net": [
+"mh4u_item_spider_web",
+0
+],
+"Nitroshroom": [
+"mh4u_item_mushroom_red",
+1
+],
+"No Item": [
+"mh4u_item_questionmark_white",
+0
+],
+"No Mask": [
+"mh4u_item_questionmark_white",
+0
+],
+"Normal S Lv1": [
+"mh4u_item_ammo_white",
+0
+],
+"Normal S Lv2": [
+"mh4u_item_ammo_white",
+0
+],
+"Normal S Lv3": [
+"mh4u_item_ammo_white",
+0
+],
+"Nutrients": [
+"mh4u_item_liquid_cyan",
+6
+],
+"Oceanic Fountain": [
+"mh4u_item_questionmark_white",
+0
+],
+"Odd Egg": [
+"mh4u_item_egg_green",
+2
+],
+"Old Bug Net": [
+"mh4u_item_bugnet_grey",
+10
+],
+"Old Pickaxe": [
+"mh4u_item_pickaxe_grey",
+10
+],
+"Organizer Guide": [
+"mh4u_item_book_blue",
+3
+],
+"Oxygen Supply": [
+"mh4u_item_questionmark_white",
+0
+],
+"Pack Rat Guide": [
+"mh4u_item_book_red",
+1
+],
+"Paint S": [
+"mh4u_item_ammo_pink",
+8
+],
+"Paintball": [
+"mh4u_item_bomb_pink",
+8
+],
+"Paintberry": [
+"mh4u_item_seed_pink",
+8
+],
+"Pale Extract": [
+"mh4u_item_liquid_white",
+0
+],
+"Para S Lv1": [
+"mh4u_item_ammo_yellow",
+4
+],
+"Para S Lv2": [
+"mh4u_item_ammo_yellow",
+4
+],
+"Paralysis Knife": [
+"mh4u_item_knife_yellow",
+4
+],
+"Paralysis Sac": [
+"mh4u_item_sac_yellow",
+4
+],
+"Parashroom": [
+"mh4u_item_mushroom_yellow",
+4
+],
+"Paw Pass Ticket": [
+"mh4u_item_ticket_white",
+0
+],
+"Pelagicite Ore": [
+"mh4u_item_ore_orange",
+7
+],
+"Pellet S Lv1": [
+"mh4u_item_ammo_white",
+0
+],
+"Pellet S Lv2": [
+"mh4u_item_ammo_white",
+0
+],
+"Pellet S Lv3": [
+"mh4u_item_ammo_white",
+0
+],
+"Perfect Paddle": [
+"mh4u_item_questionmark_green",
+2
+],
+"Pierce S Lv1": [
+"mh4u_item_ammo_white",
+0
+],
+"Pierce S Lv2": [
+"mh4u_item_ammo_white",
+0
+],
+"Pierce S Lv3": [
+"mh4u_item_ammo_white",
+0
+],
+"Piggie": [
+"mh4u_item_questionmark_white",
+0
+],
+"Pin Tuna": [
+"mh4u_item_fish_grey",
+10
+],
+"Pink Liver": [
+"mh4u_item_meat_pink",
+8
+],
+"Pinnacle Coin": [
+"mh4u_item_coin_red",
+1
+],
+"Pirate Booty": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Pitfall Trap": [
+"mh4u_item_trap_green",
+2
+],
+"Pittance Fang": [
+"mh4u_item_fang_yellow",
+4
+],
+"Poison Knife": [
+"mh4u_item_knife_purple",
+5
+],
+"Poison S Lv1": [
+"mh4u_item_ammo_purple",
+5
+],
+"Poison S Lv2": [
+"mh4u_item_ammo_purple",
+5
+],
+"Poison Sac": [
+"mh4u_item_sac_purple",
+5
+],
+"Poison Smoke Bmb": [
+"mh4u_item_ammo_purple",
+5
+],
+"Poisoned Meat": [
+"mh4u_item_meat_purple",
+5
+],
+"Popfish": [
+"mh4u_item_fish_grey",
+10
+],
+"Popo Tongue": [
+"mh4u_item_meat_red",
+1
+],
+"Portable Spit": [
+"mh4u_item_bbqspit_red",
+1
+],
+"Potion": [
+"mh4u_item_liquid_green",
+2
+],
+"Powderstone": [
+"mh4u_item_ore_red",
+1
+],
+"Power Paddle": [
+"mh4u_item_questionmark_white",
+0
+],
+"Powercharm": [
+"mh4u_item_sac_red",
+1
+],
+"Powertalon": [
+"mh4u_item_fang_red",
+1
+],
+"Prismshroom Lamp": [
+"mh4u_item_mushroom_white",
+0
+],
+"Prize Gold Sword": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Psychoserum": [
+"mh4u_item_liquid_orange",
+7
+],
+"Quality Fin": [
+"mh4u_item_fish_orange",
+7
+],
+"Quality Sac": [
+"mh4u_item_sac_purple",
+5
+],
+"Quality Sponge": [
+"mh4u_item_hide_yellow",
+4
+],
+"Queen Needle": [
+"mh4u_item_questionmark_white",
+0
+],
+"Queen's Spirit": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Qurupeco Coin": [
+"mh4u_item_coin_white",
+0
+],
+"Qurupeco Feather": [
+"mh4u_item_hide_pink",
+8
+],
+"Qurupeco Lamp": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Qurupeco Scale": [
+"mh4u_item_scale_pink",
+8
+],
+"Qurupeco Scale+": [
+"mh4u_item_scale_pink",
+8
+],
+"Qurupeco Wing": [
+"mh4u_item_hide_pink",
+8
+],
+"R.Ludroth Claw": [
+"mh4u_item_fang_yellow",
+4
+],
+"R.Ludroth Claw+": [
+"mh4u_item_fang_yellow",
+4
+],
+"R.Ludroth Coin": [
+"mh4u_item_coin_blue",
+3
+],
+"R.Ludroth Crest": [
+"mh4u_item_scale_yellow",
+4
+],
+"R.Ludroth Crest+": [
+"mh4u_item_scale_yellow",
+4
+],
+"R.Ludroth Scale": [
+"mh4u_item_scale_yellow",
+4
+],
+"R.Ludroth Scale+": [
+"mh4u_item_scale_yellow",
+4
+],
+"R.Ludroth Tail": [
+"mh4u_item_scale_yellow",
+4
+],
+"Rare Scarab": [
+"mh4u_item_bug_yellow",
+4
+],
+"Rare Steak": [
+"mh4u_item_meat_orange",
+7
+],
+"Rath Marrow": [
+"mh4u_item_carapace_red",
+1
+],
+"Rath Medulla": [
+"mh4u_item_carapace_red",
+1
+],
+"Rath Piggie": [
+"mh4u_item_questionmark_red",
+1
+],
+"Rath Talon": [
+"mh4u_item_fang_red",
+1
+],
+"Rathalos Coin": [
+"mh4u_item_coin_red",
+1
+],
+"Rathalos Plate": [
+"mh4u_item_scale_red",
+1
+],
+"Rathalos Ruby": [
+"mh4u_item_monster_jewel_red",
+1
+],
+"Rathalos Scale": [
+"mh4u_item_scale_red",
+1
+],
+"Rathalos Scale+": [
+"mh4u_item_scale_red",
+1
+],
+"Rathalos Shell": [
+"mh4u_item_shell_red",
+1
+],
+"Rathalos Tail": [
+"mh4u_item_carapace_red",
+1
+],
+"Rathalos Webbing": [
+"mh4u_item_webbing_red",
+1
+],
+"RathalosCarapace": [
+"mh4u_item_carapace_red",
+1
+],
+"Rathian Carapace": [
+"mh4u_item_shell_green",
+2
+],
+"Rathian Coin": [
+"mh4u_item_coin_green",
+2
+],
+"Rathian Plate": [
+"mh4u_item_scale_green",
+2
+],
+"Rathian Ruby": [
+"mh4u_item_monster_jewel_green",
+2
+],
+"Rathian Scale": [
+"mh4u_item_scale_green",
+2
+],
+"Rathian Scale+": [
+"mh4u_item_scale_green",
+2
+],
+"Rathian Shell": [
+"mh4u_item_shell_green",
+2
+],
+"Rathian Spike": [
+"mh4u_item_carapace_green",
+2
+],
+"Rathian Spike+": [
+"mh4u_item_carapace_green",
+2
+],
+"Rathian Webbing": [
+"mh4u_item_webbing_green",
+2
+],
+"Ration": [
+"mh4u_item_meat_orange",
+7
+],
+"Raw Meat": [
+"mh4u_item_meat_red",
+1
+],
+"Recov S Lv1": [
+"mh4u_item_ammo_green",
+2
+],
+"Recov S Lv2": [
+"mh4u_item_ammo_green",
+2
+],
+"Red Coral Stone": [
+"mh4u_item_ore_red",
+1
+],
+"Rheno Carapace": [
+"mh4u_item_carapace_grey",
+10
+],
+"Rhenoplos Scalp": [
+"mh4u_item_carapace_grey",
+10
+],
+"Rhenoplos Shell": [
+"mh4u_item_shell_grey",
+10
+],
+"Ripened Mushroom": [
+"mh4u_item_mushroom_green",
+2
+],
+"Royal Rhino": [
+"mh4u_item_bug_cyan",
+6
+],
+"Rustshard": [
+"mh4u_item_questionmark_grey",
+10
+],
+"Sandstone Plant": [
+"mh4u_item_herb_white",
+0
+],
+"Sap Plant": [
+"mh4u_item_herb_white",
+0
+],
+"Saturnian": [
+"mh4u_item_questionmark_white",
+0
+],
+"Saturnian Trap": [
+"mh4u_item_trap_white",
+0
+],
+"Scatterfish": [
+"mh4u_item_fish_grey",
+10
+],
+"Scatternut": [
+"mh4u_item_seed_grey",
+10
+],
+"Screamer": [
+"mh4u_item_questionmark_grey",
+10
+],
+"Sea Lord Coin": [
+"mh4u_item_coin_blue",
+3
+],
+"Sea-King's Scale": [
+"mh4u_item_scale_blue",
+3
+],
+"Sharpened Fang": [
+"mh4u_item_fang_orange",
+7
+],
+"Sharq Ticket": [
+"mh4u_item_fish_cyan",
+6
+],
+"Sharqskin": [
+"mh4u_item_fish_blue",
+3
+],
+"Shell Shocker": [
+"mh4u_item_carapace_cyan",
+6
+],
+"Shell Shocker+": [
+"mh4u_item_carapace_cyan",
+6
+],
+"Shining Charm": [
+"mh4u_item_charm_stone_yellow",
+4
+],
+"Shining Starfish": [
+"mh4u_item_fish_yellow",
+4
+],
+"Shock Trap": [
+"mh4u_item_trap_purple",
+5
+],
+"Shroom Germ": [
+"mh4u_item_mushroom_white",
+0
+],
+"Shroom Germ+": [
+"mh4u_item_mushroom_yellow",
+4
+],
+"Silver Egg": [
+"mh4u_item_egg_white",
+0
+],
+"Sirensea Lamp": [
+"mh4u_item_questionmark_red",
+1
+],
+"Skypiercer": [
+"mh4u_item_fang_purple",
+5
+],
+"Sleep Herb": [
+"mh4u_item_herb_cyan",
+6
+],
+"Sleep Knife": [
+"mh4u_item_knife_cyan",
+6
+],
+"Sleep S Lv1": [
+"mh4u_item_ammo_cyan",
+6
+],
+"Sleep S Lv2": [
+"mh4u_item_ammo_cyan",
+6
+],
+"Sleep Sac": [
+"mh4u_item_sac_blue",
+3
+],
+"Sleepyfish": [
+"mh4u_item_fish_cyan",
+6
+],
+"Slicing S": [
+"mh4u_item_ammo_white",
+0
+],
+"Small Barrel": [
+"mh4u_item_barrel_yellow",
+4
+],
+"Small Goldenfish": [
+"mh4u_item_fish_yellow",
+4
+],
+"Smith's Notebook": [
+"mh4u_item_book_red",
+1
+],
+"Smoke Bomb": [
+"mh4u_item_smoke_white",
+0
+],
+"Snakebee Larva": [
+"mh4u_item_bug_orange",
+7
+],
+"Snowflake Plant": [
+"mh4u_item_herb_red",
+1
+],
+"Sonic Bomb": [
+"mh4u_item_bomb_grey",
+10
+],
+"SoulHunter Tag": [
+"mh4u_item_questionmark_green",
+2
+],
+"Spare Spear": [
+"mh4u_item_questionmark_orange",
+7
+],
+"Spider Web": [
+"mh4u_item_spider_web",
+0
+],
+"Spongy Hide": [
+"mh4u_item_hide_yellow",
+4
+],
+"Spongy Hide+": [
+"mh4u_item_hide_yellow",
+4
+],
+"Steel Egg": [
+"mh4u_item_egg_grey",
+10
+],
+"Stone": [
+"mh4u_item_ore_grey",
+10
+],
+"Stormsender Seed": [
+"mh4u_item_seed_yellow",
+4
+],
+"Stout Horn": [
+"mh4u_item_fang_yellow",
+4
+],
+"Strange Beak": [
+"mh4u_item_bone_yellowgreen",
+9
+],
+"Stunning Quill": [
+"mh4u_item_scale_yellow",
+4
+],
+"Sturdy Fang": [
+"mh4u_item_fang_yellow",
+4
+],
+"Sturdy Fang+": [
+"mh4u_item_fang_yellow",
+4
+],
+"Sub S Lv1": [
+"mh4u_item_ammo_blue",
+3
+],
+"Sub S Lv2": [
+"mh4u_item_ammo_blue",
+3
+],
+"Sunspire Jewel": [
+"mh4u_item_jewel_white",
+0
+],
+"Super-sized Dung": [
+"mh4u_item_questionmark_orange",
+7
+],
+"Sushifish": [
+"mh4u_item_fish_orange",
+7
+],
+"Sushifish Bait": [
+"mh4u_item_bait_yellow",
+4
+],
+"Throwing Knife": [
+"mh4u_item_knife_white",
+0
+],
+"Thunder S": [
+"mh4u_item_ammo_yellow",
+4
+],
+"Thunderbug": [
+"mh4u_item_bug_yellow",
+4
+],
+"Timeworn Charm": [
+"mh4u_item_charm_stone_red",
+1
+],
+"Tinged Meat": [
+"mh4u_item_meat_yellow",
+4
+],
+"Toadstool": [
+"mh4u_item_mushroom_purple",
+5
+],
+"Torch": [
+"mh4u_item_torch",
+0
+],
+"Toxin Sac": [
+"mh4u_item_sac_purple",
+5
+],
+"Tranq Bomb": [
+"mh4u_item_bomb_red",
+1
+],
+"Tranq Knife": [
+"mh4u_item_knife_red",
+1
+],
+"Tranq S": [
+"mh4u_item_ammo_red",
+1
+],
+"Tranquilizer": [
+"mh4u_item_liquid_red",
+1
+],
+"Trap Tool": [
+"mh4u_item_traptool_green",
+2
+],
+"Treasure Tracker": [
+"mh4u_item_questionmark_white",
+0
+],
+"Tuna Bait": [
+"mh4u_item_fish_cyan",
+6
+],
+"Twisted Horn": [
+"mh4u_item_fang_yellow",
+4
+],
+"Twstd Horn Objet": [
+"mh4u_item_fang_yellow",
+4
+],
+"UW Ballista Ammo": [
+"mh4u_item_ammo_blue",
+3
+],
+"Uncanny Hide": [
+"mh4u_item_hide_red",
+1
+],
+"Uncanny Hide+": [
+"mh4u_item_hide_red",
+1
+],
+"Unique Mushroom": [
+"mh4u_item_mushroom_white",
+0
+],
+"Unknown Skull": [
+"mh4u_item_bone_yellow",
+4
+],
+"Unnerving Talon": [
+"mh4u_item_fang_red",
+1
+],
+"Unnerving Talon+": [
+"mh4u_item_fang_red",
+1
+],
+"Uragaan Carapace": [
+"mh4u_item_carapace_red",
+1
+],
+"Uragaan Coin": [
+"mh4u_item_coin_red",
+1
+],
+"Uragaan Jaw": [
+"mh4u_item_fang_red",
+1
+],
+"Uragaan Marrow": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Uragaan Ruby": [
+"mh4u_item_monster_jewel_red",
+1
+],
+"Uragaan Scale": [
+"mh4u_item_scale_red",
+1
+],
+"Uragaan Scale+": [
+"mh4u_item_scale_red",
+1
+],
+"Uragaan Scute": [
+"mh4u_item_carapace_yellow",
+4
+],
+"Uragaan Shell": [
+"mh4u_item_carapace_red",
+1
+],
+"Uroktor Scale": [
+"mh4u_item_scale_red",
+1
+],
+"Velvety Hide": [
+"mh4u_item_hide_white",
+0
+],
+"Vermilion Scale": [
+"mh4u_item_scale_red",
+1
+],
+"Vivid Feather": [
+"mh4u_item_carapace_yellowgreen",
+9
+],
+"Voucher": [
+"mh4u_item_mealticket_white",
+0
+],
+"Warm Pelt": [
+"mh4u_item_hide_green",
+2
+],
+"Water S": [
+"mh4u_item_ammo_cyan",
+6
+],
+"Waterblock Seed": [
+"mh4u_item_seed_cyan",
+6
+],
+"Well-done Steak": [
+"mh4u_item_meat_orange",
+7
+],
+"Whetfish": [
+"mh4u_item_fish_yellow",
+4
+],
+"Whetfish Bait": [
+"mh4u_item_fish_yellow",
+4
+],
+"Whetstone": [
+"mh4u_item_whetstone",
+0
+],
+"Wonderful Beak": [
+"mh4u_item_fang_pink",
+8
+],
+"Worm": [
+"mh4u_item_bait_grey",
+10
+],
+"Wyvern Claw": [
+"mh4u_item_fang_white",
+0
+],
+"Wyvern Egg": [
+"mh4u_item_egg_white",
+0
+],
+"Wyvern Fang": [
+"mh4u_item_fang_white",
+0
+],
+"Wyvern Lord Coin": [
+"mh4u_item_coin_white",
+0
+],
+"Wyvern Stone": [
+"mh4u_item_ore_green",
+2
+],
+"Wyvern Tear": [
+"mh4u_item_carapace_blue",
+3
+],
+"WyvernFire Lv1": [
+"mh4u_item_ammo_red",
+1
+],
+"WyvernFire Lv2": [
+"mh4u_item_ammo_red",
+1
+],
+"WyvernFire Lv3": [
+"mh4u_item_ammo_red",
+1
+],
+"Wyverngold": [
+"mh4u_item_questionmark_yellow",
+4
+],
+"Wyvrnhide Ticket": [
+"mh4u_item_hide_grey",
+10
+],
+"Yambug": [
+"mh4u_item_bug_blue",
+3
+]
+}

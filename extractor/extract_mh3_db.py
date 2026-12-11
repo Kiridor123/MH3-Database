@@ -1197,12 +1197,45 @@ def main():
                     for iid, qty, pct in read_zero_reward_table(em.data, bfo):
                         drop_rows.append((mid, rk, "break", f"Rotura: {p_es}", f"Break: {p_en}", iid, qty, pct))
 
-        # Free Hunt / Intruder Bonus (rem_item_tbl_em / rem_item_tbl_em_u, indices 1..19)
-        if mid < 20:
+        # Free Hunt / Intruder Bonus (rem_item_tbl_em / rem_item_tbl_em_u)
+        # Indexed by large-monster bonus slot (1..18), NOT by monster_id!
+        FREEHUNT_IDX = {
+            1: 1,   # Rathian
+            2: 2,   # Rathalos
+            3: 3,   # Qurupeco
+            4: 4,   # Gigginox
+            5: 5,   # Barioth
+            6: 6,   # Diablos
+            7: 7,   # Deviljho (HR only)
+            8: 8,   # Barroth
+            9: 9,   # Uragaan
+            12: 10, # Great Jaggi
+            15: 11, # Lagiacrus
+            16: 12, # Royal Ludroth
+            18: 13, # Gobul
+            19: 14, # Agnaktor
+            20: 15, # Ceadeus (LR only)
+            24: 16, # Alatreon (HR only)
+            25: 17, # Jhen Mohran
+            14: 18, # Great Baggi
+        }
+        fh_idx = FREEHUNT_IDX.get(mid)
+        if fh_idx is not None:
             for rk, fbase in [("LR", free_lr_base), ("HR", free_hr_base)]:
-                ffo = qd.ptr_at(fbase + mid * 4)
+                if rk == "LR" and mid in (7, 24):
+                    continue  # Deviljho & Alatreon are HR-only (LR slot is dummy Raw Meat)
+                if rk == "HR" and mid == 20:
+                    continue  # Ceadeus is Village (LR)-only in MH3
+                ffo = qd.ptr_at(fbase + fh_idx * 4)
                 for iid, qty, pct in read_zero_reward_table(qd.data, ffo):
                     drop_rows.append((mid, rk, "freehunt", "Bosque de Moga / Intruso", "Moga Woods / Intruder", iid, qty, pct))
+
+    # Strip dummy LR rows for HR-only monsters (Deviljho=7, Alatreon=24) and HR rows for LR-only Ceadeus=20
+    drop_rows = [
+        r for r in drop_rows
+        if not (r[0] in (7, 24) and r[1] == "LR")
+        and not (r[0] == 20 and r[1] == "HR")
+    ]
 
     cur.executemany("INSERT INTO monsters VALUES (?,?,?,?,?,?,?,?,?)", mon_rows)
     cur.executemany(
