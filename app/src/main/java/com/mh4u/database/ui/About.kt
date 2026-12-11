@@ -76,8 +76,8 @@ fun AboutScreen(onMenu: () -> Unit) {
                     Spacer(Modifier.height(12.dp))
                     Text(
                         tr(
-                            "MH3 Database es una enciclopedia 100% offline para Monster Hunter Tri (Wii · RMHP08): monstruos, hitzones, armas, piezas de ballesta, sets de armaduras, misiones de Aldea Moga y Ciudad Loc Lac (con guía de avance de RC), mapas de recolección, habilidades, adornos, combinaciones, constructor de sets, lista de deseos y calculadora de daño.",
-                            "MH3 Database is a 100% offline encyclopedia for Monster Hunter Tri (Wii · RMHP08): monsters, hitzones, weapons, bowgun parts, armor sets, Moga Village & Loc Lac quests (with HR progression guide), gathering maps, skills, decorations, combining, armor set builder, wishlists, and damage calculator.",
+                            "MH3 Database es una enciclopedia 100% offline para Monster Hunter Tri (Wii · RMHP08): monstruos, hitzones, armas, piezas de ballesta, sets de armaduras, misiones de Aldea Moga y Ciudad Loc Lac (con guía de avance de RC), mapas de recolección, habilidades, adornos, combinaciones, constructor de sets y lista de deseos.",
+                            "MH3 Database is a 100% offline encyclopedia for Monster Hunter Tri (Wii · RMHP08): monsters, hitzones, weapons, bowgun parts, armor sets, Moga Village & Loc Lac quests (with HR progression guide), gathering maps, skills, decorations, combining, armor set builder, and wishlists.",
                         ),
                         style = MaterialTheme.typography.bodyLarge,
                     )

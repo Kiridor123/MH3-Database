@@ -9,7 +9,7 @@ Enciclopedia 100% offline para **Monster Hunter Tri (Wii · RMHP08)** en Android
 - **Misiones (162):** Aldea Moga, Ciudad Loc Lac y Arena, con etiquetas **Clave** y **Urgente**, guía de avance de estrellas y **RC mínimo** en Loc Lac (`RC 1–8`, `RC 9–17`, `RC 18–30`, `RC 31–39`, `RC 40–50`, `RC 51+`), misiones requisito navegables y tablas de recompensas.
 - **Mapas y Recolección (10 mapas · 1.815 registros):** Mapas con zoom, monstruos por zona y tablas de recolección (Rango Bajo, Rango Alto y Caza Libre / Bosque de Moga).
 - **Objetos (746), Habilidades (84 árboles / 197 activas), Adornos (131), Combinaciones (131).**
-- **Herramientas:** Buscador global, Constructor de Sets (ASB), Lista de Deseos y Calculadora de Daño.
+- **Herramientas:** Buscador global, Constructor de Sets (ASB), Lista de Deseos.
 
 ## Créditos y Licencia
 - Interfaz base: [@Jesuito241/MH4uDatabase](https://github.com/Jesuito241/MH4uDatabase) (GPLv3) e inspirado en [Gathering Hall Studios](https://github.com/gatheringhallstudios).

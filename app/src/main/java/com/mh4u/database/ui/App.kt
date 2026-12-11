@@ -83,7 +83,7 @@ private val entries = listOf(
     DrawerEntry("wishlists", "Lista de Deseos", "Wishlists", "drawer_wishlists"),
 )
 
-private val rootRoutes = entries.map { it.route }.toSet() + setOf("options", "languages", "calc", "about")
+private val rootRoutes = entries.map { it.route }.toSet() + setOf("options", "languages", "about")
 
 @Composable
 fun AppRoot() {
@@ -169,26 +169,6 @@ fun AppRoot() {
                             modifier = Modifier.padding(horizontal = 12.dp),
                         )
                     }
-                    // Calculadora de daño: sección propia, justo después de las secciones de datos.
-                    NavigationDrawerItem(
-                        label = { Text(tr("Calculadora de daño", "Damage Calculator")) },
-                        selected = route == "calc",
-                        onClick = {
-                            scope.launch { drawer.close() }
-                            nav.navigate("calc") {
-                                popUpTo(nav.graph.findStartDestination().id) { saveState = true }
-                                launchSingleTop = true
-                                restoreState = true
-                            }
-                        },
-                        icon = {
-                            Icon(
-                                Icons.Filled.Calculate, contentDescription = null,
-                                tint = if (route == "calc") MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
-                            )
-                        },
-                        modifier = Modifier.padding(horizontal = 12.dp),
-                    )
                     HorizontalDivider(Modifier.padding(vertical = 8.dp, horizontal = 16.dp))
                     NavigationDrawerItem(
                         label = { Text(tr("Opciones", "Options")) },
@@ -371,7 +351,6 @@ fun AppRoot() {
 
             composable("options") { OptionsScreen(openMenu) }
             composable("languages") { LanguagesScreen(openMenu) }
-            composable("calc") { CalculatorScreen(openMenu) }
             composable("about") { AboutScreen(openMenu) }
 
             composable("palicos") {
